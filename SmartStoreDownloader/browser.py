@@ -1,2 +1,2 @@
 def open_page(url):
-    print(url)
+    print(f"Open: {url}")

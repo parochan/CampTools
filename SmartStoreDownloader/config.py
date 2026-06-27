@@ -1,5 +1,7 @@
-APP_NAME = "CampTools - SmartStore Downloader"
-VERSION = "0.3.0"
-
-WINDOW_WIDTH = 800
-WINDOW_HEIGHT = 500
+APP_NAME="CampTools - SmartStore Downloader"
+VERSION="0.4.0"
+DEFAULT_WINDOW_WIDTH=900
+DEFAULT_WINDOW_HEIGHT=600
+CONFIG_FILE="config.json"
+DEFAULT_DOWNLOAD_FOLDER="output"
+LOG_FOLDER="logs"
